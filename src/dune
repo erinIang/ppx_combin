@@ -1,0 +1,7 @@
+(library
+ (name ppx_combin)
+ (public_name ppx_combin)
+ (kind ppx_rewriter)
+ (libraries ppxlib combin)
+ (ppx_runtime_libraries combin)
+ (preprocess (pps ppxlib.metaquot)))
